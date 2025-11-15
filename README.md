@@ -15,7 +15,7 @@
 
 ## Intent Implícita Implementada
 
-**ACTION_SEND**: Permite ao usuário compartilhar o resultado do quiz em aplicativos de mensagens, redes sociais ou e-mail. O texto compartilhado é: "Meu perfil dev é '[PERFIL]'! Descubra o seu no DevMatch."
+**ACTION_SEND**: Permite ao usuário compartilhar o resultado do quiz.
 
 ## Fragment Implementado
 
