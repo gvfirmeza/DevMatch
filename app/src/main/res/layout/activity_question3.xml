@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/questionNumberTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/question_3_of_3"
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        android:alpha="0.8"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="8dp"
+        android:layout_marginTop="32dp"
+        app:cardBackgroundColor="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/questionNumberTextView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/questionTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/question_3"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#1A237E"
+                android:layout_marginBottom="24dp"/>
+
+            <CheckBox
+                android:id="@+id/checkBoxDoc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/option_3_doc"
+                android:textSize="18sp"
+                android:padding="16dp"
+                android:background="@drawable/checkbox_background"
+                android:button="@null"
+                android:drawableEnd="@drawable/ic_checkbox_selector"
+                android:layout_marginBottom="12dp"/>
+
+            <CheckBox
+                android:id="@+id/checkBoxMeetings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/option_3_meetings"
+                android:textSize="18sp"
+                android:padding="16dp"
+                android:background="@drawable/checkbox_background"
+                android:button="@null"
+                android:drawableEnd="@drawable/ic_checkbox_selector"
+                android:layout_marginBottom="12dp"/>
+
+            <CheckBox
+                android:id="@+id/checkBoxDeploy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/option_3_deploy"
+                android:textSize="18sp"
+                android:padding="16dp"
+                android:background="@drawable/checkbox_background"
+                android:button="@null"
+                android:drawableEnd="@drawable/ic_checkbox_selector"
+                android:layout_marginBottom="12dp"/>
+
+            <CheckBox
+                android:id="@+id/checkBoxBugs"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/option_3_bugs"
+                android:textSize="18sp"
+                android:padding="16dp"
+                android:background="@drawable/checkbox_background"
+                android:button="@null"
+                android:drawableEnd="@drawable/ic_checkbox_selector"
+                android:layout_marginBottom="12dp"/>
+
+            <CheckBox
+                android:id="@+id/checkBoxPerformance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/option_3_performance"
+                android:textSize="18sp"
+                android:padding="16dp"
+                android:background="@drawable/checkbox_background"
+                android:button="@null"
+                android:drawableEnd="@drawable/ic_checkbox_selector"/>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <Button
+        android:id="@+id/resultButton"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:text="@string/result_button"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="@drawable/button_background"
+        android:textColor="@android:color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="32dp"
+        android:elevation="8dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Corpo do controle -->
+    <path
+        android:fillColor="#667eea"
+        android:pathData="M85,35C85,30 81,25 75,25H45C39,25 35,30 35,35L25,65C23,72 28,80 35,80C40,80 44,76 45,71L48,65H72L75,71C76,76 80,80 85,80C92,80 97,72 95,65L85,35Z"/>
+    
+    <!-- D-pad (seta para cima) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,45h4v-6h-4z"/>
+    <!-- D-pad (seta para baixo) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,51h4v6h-4z"/>
+    <!-- D-pad (seta para esquerda) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,45h6v4h-6z"/>
+    <!-- D-pad (seta para direita) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,45h6v4h-6z"/>
+    
+    <!-- Botões A/B (círculos) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,50m-4,0a4,4 0,1,1 8,0a4,4 0,1,1 -8,0"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,43m-4,0a4,4 0,1,1 8,0a4,4 0,1,1 -8,0"/>
+    
+    <!-- Botões start/select (retângulos pequenos) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,53h4v2h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,53h4v2h-4z"/>
+</vector>
+

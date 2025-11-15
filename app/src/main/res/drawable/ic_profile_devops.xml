@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Nuvem -->
+    <path
+        android:fillColor="#667eea"
+        android:pathData="M85,50c0,-2.5 -0.5,-5 -1.5,-7.2c-3,-7 -10,-12 -18,-12c-2,0 -4,0.3 -6,1c-4,-6 -11,-10 -19,-10c-12.5,0 -22.5,10 -22.5,22.5c0,1.5 0.2,3 0.5,4.5c-7,2 -12,8.5 -12,16c0,9.5 7.5,17 17,17h55c11,0 20,-9 20,-20c0,-10 -7.5,-18.5 -17,-20z"/>
+    
+    <!-- Círculo interno -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,55m-8,0a8,8 0,1,1 16,0a8,8 0,1,1 -16,0"/>
+    
+    <!-- Pontos ao redor -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,45m-3,0a3,3 0,1,1 6,0a3,3 0,1,1 -6,0"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,55m-3,0a3,3 0,1,1 6,0a3,3 0,1,1 -6,0"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,65m-3,0a3,3 0,1,1 6,0a3,3 0,1,1 -6,0"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,65m-3,0a3,3 0,1,1 6,0a3,3 0,1,1 -6,0"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,55m-3,0a3,3 0,1,1 6,0a3,3 0,1,1 -6,0"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,45m-3,0a3,3 0,1,1 6,0a3,3 0,1,1 -6,0"/>
+</vector>
+
